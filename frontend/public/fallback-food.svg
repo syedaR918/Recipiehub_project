@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="Recipe image unavailable">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#edf4ef"/>
+      <stop offset="1" stop-color="#dfe8d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <circle cx="450" cy="290" r="178" fill="#fff" stroke="#b8cbbf" stroke-width="10"/>
+  <circle cx="450" cy="290" r="138" fill="#f7f5ef"/>
+  <g fill="#2f7d69">
+    <path d="M450 202c-48 28-75 69-70 112 44 24 94 24 140 0 5-43-22-84-70-112z"/>
+    <circle cx="405" cy="268" r="26"/>
+    <circle cx="495" cy="268" r="26"/>
+  </g>
+  <path d="M330 414c76 48 164 48 240 0" fill="none" stroke="#8ba798" stroke-width="12" stroke-linecap="round"/>
+</svg>
